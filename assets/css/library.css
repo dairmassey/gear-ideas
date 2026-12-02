@@ -192,3 +192,7 @@ a.comp-card:hover { border-color: var(--color-border-dark); }
 .idx__cols span { white-space: nowrap; }
 .idx__cols:not(.idx__cols--refs), .idx__srow { grid-template-columns: minmax(0, 1fr) 60px 80px 80px 16px; }
 @media (max-width: 560px) { .idx__srow { grid-template-columns: repeat(3, minmax(0, 1fr)) 16px; } }
+
+/* In progress status: half-filled circle */
+.idx__mark--progress circle { stroke: var(--color-text-headline); }
+.idx__mark--progress path { fill: var(--color-text-headline); }
