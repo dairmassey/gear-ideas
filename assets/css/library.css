@@ -185,3 +185,10 @@ a.comp-card:hover { border-color: var(--color-border-dark); }
 .idx__name small { font-size: var(--text-utility3-size); line-height: 16px; letter-spacing: 0; color: var(--color-text-tertiary); }
 .idx__source { letter-spacing: 0; }
 .code pre { font-size: 12.5px; line-height: 1.6; white-space: pre-wrap; }
+
+/* Stats as percentages: wider value columns for "EPC vs avg" / "Earn share" */
+.idx__cols:not(.idx__cols--refs), .idx__srow { grid-template-columns: minmax(0, 1fr) 56px 72px 76px 16px; }
+@media (max-width: 560px) { .idx__srow { grid-template-columns: repeat(3, minmax(0, 1fr)) 16px; } }
+.idx__cols span { white-space: nowrap; }
+.idx__cols:not(.idx__cols--refs), .idx__srow { grid-template-columns: minmax(0, 1fr) 60px 80px 80px 16px; }
+@media (max-width: 560px) { .idx__srow { grid-template-columns: repeat(3, minmax(0, 1fr)) 16px; } }
